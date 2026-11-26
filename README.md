@@ -10,7 +10,7 @@ tracking on the Bigscreen Beyond 2e via the official Bigscreen eye tracking soft
 > This is a *Plugin* for Resonite, NOT a mod. Using this won't prevent you from joining other sessions.
 
 0. Prerequisite: [Install and set up the Beyond 2e's Native Eyetracking software](https://store.bigscreenvr.com/blogs/beyond/beyond-2e-eyetracking-setup-guide-with-vrchat).
-1. [Download the latest version](https://github.com/zenuru-merps/ResoniteBeyond2eDriver/releases/latest) of the plugin, and place it in the `Libraries` folder within your Resonitezinstallation directory.
+1. [Download the latest version](https://github.com/zenuru-merps/ResoniteBeyond2eDriver/releases/latest) of the plugin, and place it in the `Libraries` folder within your Resonite installation directory.
 2. Modify Resonite's launch arguments in Steam and append the following: `-LoadAssembly Libraries/BsB2eDriver.dll`
 3. Before starting Resonite, ensure the Beyond Eyetracking software is running, and __enable the VRCFT recipient checkbox.__
 > [!NOTE]
